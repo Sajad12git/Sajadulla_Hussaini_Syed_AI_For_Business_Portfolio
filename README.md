@@ -19,7 +19,8 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-The public Google Drive portfolio link is pending verification.<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1NydlDZEO30NCj7BZ6fGq3XYYUuHxewMK)<br>
+Public viewing permission is pending activation.<br>
 
 ## Learning resource<br>
 Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*, 3rd edition. [Companion notebooks](https://github.com/ageron/handson-ml3).<br>
