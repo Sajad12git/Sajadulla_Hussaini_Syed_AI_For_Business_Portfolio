@@ -20,6 +20,7 @@ Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/1NydlDZEO30NCj7BZ6fGq3XYYUuHxewMK)<br>
+Project 6 — [Open the updated notebook in Google Colab](https://colab.research.google.com/drive/1QESP0cj0kl-5EBxEVq0KK5GLnX1lfD2S)<br>
 
 ## Learning resource<br>
 Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*, 3rd edition. [Companion notebooks](https://github.com/ageron/handson-ml3).<br>
