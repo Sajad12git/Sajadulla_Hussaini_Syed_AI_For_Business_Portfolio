@@ -20,8 +20,14 @@ Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/1NydlDZEO30NCj7BZ6fGq3XYYUuHxewMK)<br>
-Project 1 — [Open the notebook in Google Colab](https://colab.research.google.com/drive/1BvJihF5ntI-fsgc_0DFyyiAb4inuKTMM)<br>
-Project 6 — [Open the updated notebook in Google Colab](https://colab.research.google.com/drive/1QESP0cj0kl-5EBxEVq0KK5GLnX1lfD2S)<br>
+
+Project 1 — [Machine Learning Review (.ipynb)](https://colab.research.google.com/drive/1BvJihF5ntI-fsgc_0DFyyiAb4inuKTMM)<br>
+Project 2 — [Classification (.ipynb)](https://drive.google.com/file/d/1M2h2Jja81isn-foIgkScyy-UqX5Bi77n/view?usp=drivesdk)<br>
+Project 3 — [Support Vector Machines (.ipynb)](https://drive.google.com/file/d/1FIFXSGe9HekU9ydD1coKuSTQE7FzsPij/view?usp=drivesdk)<br>
+Project 4 — [Decision Trees (.ipynb)](https://drive.google.com/file/d/1bM7NDEqBu5a1Rn2MH6W4W-lLygVWqVW2/view?usp=drivesdk)<br>
+Project 5 — [Dimensionality Reduction (.ipynb)](https://drive.google.com/file/d/1L5II9IsVQOwRF1iOfoXwsZTcsOmEOAPp/view?usp=drivesdk)<br>
+Project 6 — [Artificial Neural Networks (.ipynb)](https://drive.google.com/file/d/1QESP0cj0kl-5EBxEVq0KK5GLnX1lfD2S/view?usp=drivesdk)<br>
+Project 7 — [Natural Language Processing (.ipynb)](https://drive.google.com/file/d/1MuRTn3Z_SH1sF0oZ7AXAUfjEwt7mAoQ4/view?usp=drivesdk)<br>
 
 ## Learning resource<br>
 Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*, 3rd edition. [Companion notebooks](https://github.com/ageron/handson-ml3).<br>
