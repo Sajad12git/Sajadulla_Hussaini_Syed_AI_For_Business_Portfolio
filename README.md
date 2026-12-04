@@ -19,20 +19,8 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-**[Link to Project on Google](https://drive.google.com/drive/folders/1NydlDZEO30NCj7BZ6fGq3XYYUuHxewMK) — all seven .ipynb files**<br>
-Open the Google Drive folder to view or download the full collection. Individual notebook links are also listed below.<br>
 
-| Project | Chapter | Topic | Application | Notebook (.ipynb) |
-| --- | --- | --- | --- | --- |
-| 01 | 1 | Machine Learning Review | Numerical prediction and regression | [View / download](https://colab.research.google.com/drive/1BvJihF5ntI-fsgc_0DFyyiAb4inuKTMM) |
-| 02 | 3 | Classification | Predictive classification | [View / download](https://drive.google.com/file/d/1M2h2Jja81isn-foIgkScyy-UqX5Bi77n/view?usp=drivesdk) |
-| 03 | 5 | Support Vector Machines | Margin-based classification | [View / download](https://drive.google.com/file/d/1FIFXSGe9HekU9ydD1coKuSTQE7FzsPij/view?usp=drivesdk) |
-| 04 | 6 | Decision Trees | Interpretable decision rules | [View / download](https://drive.google.com/file/d/1bM7NDEqBu5a1Rn2MH6W4W-lLygVWqVW2/view?usp=drivesdk) |
-| 05 | 8 | Dimensionality Reduction | Feature reduction and model comparison | [View / download](https://drive.google.com/file/d/1L5II9IsVQOwRF1iOfoXwsZTcsOmEOAPp/view?usp=drivesdk) |
-| 06 | 10 | Artificial Neural Networks | Handwritten digit classification | [View / download](https://drive.google.com/file/d/1QESP0cj0kl-5EBxEVq0KK5GLnX1lfD2S/view?usp=drivesdk) · [Colab](https://colab.research.google.com/drive/17wmcZBM2O8wNUZwq1fjFKNFjh92uN22r?usp=sharing) |
-| 07 | 16 | Natural Language Processing | SMS spam detection | [View / download](https://drive.google.com/file/d/1MuRTn3Z_SH1sF0oZ7AXAUfjEwt7mAoQ4/view?usp=drivesdk) |
-
-For local use, open an individual Drive file and select Download. In Colab, use File → Download → Download .ipynb.<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1NydlDZEO30NCj7BZ6fGq3XYYUuHxewMK)<br>
 
 ## Learning resource<br>
 Aurélien Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*, 3rd edition. [Companion notebooks](https://github.com/ageron/handson-ml3).<br>
